@@ -31,7 +31,7 @@ Under review
 - Mignemi, G., Martinkova, P., Paganin, S.
    [Dynamic Extended Generalized Many-Facet Rasch Model: A Unified Approach to Rater-Mediated Assessment](https://doi.org/10.48550/arXiv.2610.14199)
 - Mignemi, G., Bottaro, R., Faraci, P.
-   Flexible Methods for Cross-Loadings Analysis in Bifactor Models: A Continuous Global Comparison Approach.
+   A Comparison of Flexible Methods for Cross-Loadings in Bifactor Models: Jointly Evaluating Accuracy and Estimation Failures.
 
 Published
 ======
